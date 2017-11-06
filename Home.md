@@ -4,12 +4,12 @@ Some useful ressources on the different Collections
 
 [[Blog]]
 
-[Projects](https://github.com/okfde/datenschule.de/wiki/projects)
+[[Projects]]
 
-[Testimonials](https://github.com/okfde/datenschule.de/wiki/testimonials)
+[[Testimonials]]
 
-[Workshops](https://github.com/okfde/datenschule.de/wiki/workshops)
+[[Workshops]]
 
-[Team](https://github.com/okfde/datenschule.de/wiki/team)
+[[Team]]
 
-[Cites](https://github.com/okfde/datenschule.de/wiki/cites)
+[[Cites]]
