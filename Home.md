@@ -2,7 +2,7 @@ Welcome to the datenschule.de wiki!
 
 Some useful ressources on the different Collections
 
-[Blog](https://github.com/okfde/datenschule.de/wiki/blog)
+[[Blog]]
 
 [Projects](https://github.com/okfde/datenschule.de/wiki/projects)
 
