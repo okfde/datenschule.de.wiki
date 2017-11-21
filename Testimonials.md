@@ -80,5 +80,5 @@ Damit eine Textpassage als Zitatsbubble angezeigt werden kann wird HTML benötig
 ### class speech-bubble
 Gibt an, dass es sich um eine Zitatsbubble hält
 
-### <cite>
+### cite
 Gibt den Zitatgeber an
