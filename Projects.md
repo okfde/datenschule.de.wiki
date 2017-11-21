@@ -73,7 +73,7 @@ Wird in einer Zeile unter dem Bild angezeigt, kann Markdown enthalten.
 URL zur angegeben Lizenz
 
 ### subtitle
-Kurztext der unter dem Projektbild in der Übersicht angazeigt wird.
+Kurztext der unter dem Projektbild in der Übersicht angezeigt wird.
 
 ### subtitle_en
 Übersetzung des Kurztexts in Englisch
