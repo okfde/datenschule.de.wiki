@@ -25,7 +25,7 @@ gelegt und zu git hinzugefügt werden. Alternativ kann man sie im entsprechenden
 
 Keine zu großen Dateien (maximal 1 MB) hochladen, bitte bedenke dass die Projekte auch über langsame Mobilverbindungen gelesen werden.
 
-## Tesrtimonial-Metainformationen
+## Testimonial-Metainformationen
 
 Die Metainformation müssen am Anfang der Datei stehen und von zwei Zeilen mit "---" umschlossen werden.
 ```
