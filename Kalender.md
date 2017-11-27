@@ -27,7 +27,7 @@ wann findet das Event statt
 
 ### end (optional)
 Falls das Event über mehrere Tage geht, kann hier das Enddatum angegeben werden. Im kalender stat dann immer
-<date> - <end> statt lediglich date
+date - end statt lediglich date
 
 ### featured
 Gibt an wo das Event gelistet wird:
